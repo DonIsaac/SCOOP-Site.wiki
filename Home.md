@@ -1,1 +1,1 @@
-Welcome to the SCOOP Site wiki! This is a static site generator linked to www.scooperative.org, the website for the UMD Sustainability Cooperative.
+Welcome to the SCOOP Site wiki! This the repo for www.scooperative.org, the website for the UMD Sustainability Cooperative.
